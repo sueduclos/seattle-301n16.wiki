@@ -13,8 +13,17 @@ FUNCTION (CREATES JQUERY OBJECTS): lets you find one or more elements in the pag
 
 The **jQuery()** function has one parameter: a CSS-style **selector**. This selector finds all of the **`<li>`** elements with the **class** of **hot**.
 
-**2. DO SOMETHING WITH THE ELEMENTS USING JQUERY METHODS**
+**SIMILARITIES TO DOM**
+* Selectors performs similar tasks to traditional DOM queries with simpler syntax
+* Store jQuery object in a variable just like you can with the DOM
 
+**KEY DIFFERENCES FROM DOM**
+* Cross-browser - no need to write fallback code
+* Selecting elements is simpler and more accurate
+* Simpler event handling - one method that works in all major browsers
+* Methods affect all the selected elements without the need to loop through each one
+* Additional methods are provided for popular required tasks ie. animation
+* Once you make a selection, you can apply multiple methods to it
 
 
 
