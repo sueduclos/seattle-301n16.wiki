@@ -30,3 +30,4 @@ The space between two adjacent row and two adjacent column grid lines. It's a si
 `**Grid Area**`
 The total space surrounded by four grid lines. A grid area may be comprised of any number of grid cells.
 
+Resources: [CSS Tricks ](https://css-tricks.com/snippets/css/complete-guide-grid/#grid-introduction)
